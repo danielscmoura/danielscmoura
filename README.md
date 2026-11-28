@@ -48,11 +48,22 @@
 
 ---
 
-## 🚀 Projeto em destaque
+## 🚀 Projetos
 
-### [Nome do projeto](https://github.com/danielscmoura/NOME-DO-REPO)
+> 🔒 **Em breve:** estou trabalhando em um projeto maior, que será divulgado em breve. Fique de olho! 👀
 
-[Descrição do projeto]
+### 🏥 [Clínica Médica](https://github.com/danielscmoura/trabalho-POO-clinica-medica)
+
+Sistema desktop de gestão de uma clínica médica, desenvolvido em equipe na disciplina de Programação Orientada a Objetos.
+
+- Cadastro, edição, listagem e exclusão de **pacientes, profissionais, especialidades, convênios e consultas**
+- Relatório de consultas
+- Interface gráfica em **Java Swing**, com persistência em **MySQL** via JDBC
+- Organizado com o padrão **DAO** e gerenciado com **Maven**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
 
 ---
 
