@@ -6,7 +6,7 @@
 
 # Hello! 👋
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-moura-083112273/)
+[![LinkedIan](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-moura-083112273/)
 
 <img align="right" width="360" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding" />
 
@@ -49,11 +49,22 @@
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Projects
 
-### [Project name](https://github.com/danielscmoura/REPO-NAME)
+> 🔒 **Coming soon:** I'm working on a bigger project that will be announced soon. Stay tuned! 👀
 
-[Project description]
+### 🏥 [Medical Clinic](https://github.com/danielscmoura/trabalho-POO-clinica-medica)
+
+A desktop management system for a medical clinic, built as a team project for an Object-Oriented Programming course.
+
+- Create, edit, list and delete **patients, healthcare professionals, specialties, insurance plans and appointments**
+- Appointment report
+- **Java Swing** user interface with **MySQL** persistence through JDBC
+- Structured with the **DAO** pattern and built with **Maven**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
 
 ---
 
